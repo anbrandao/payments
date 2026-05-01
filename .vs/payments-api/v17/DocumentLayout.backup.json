@@ -3,10 +3,6 @@
   "WorkspaceRootPath": "C:\\Repos\\Workspace\\CloudGames2F\\payments-api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3FB2298A-6FA2-4AF5-AE27-697704290A0D}|payments-api.csproj|c:\\repos\\workspace\\cloudgames2f\\payments-api\\payments-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{3FB2298A-6FA2-4AF5-AE27-697704290A0D}|payments-api.csproj|solutionrelative:payments-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3FB2298A-6FA2-4AF5-AE27-697704290A0D}|payments-api.csproj|c:\\repos\\workspace\\cloudgames2f\\payments-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3FB2298A-6FA2-4AF5-AE27-697704290A0D}|payments-api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -27,6 +23,10 @@
       "RelativeMoniker": "D:0:0:{3FB2298A-6FA2-4AF5-AE27-697704290A0D}|payments-api.csproj|solutionrelative:consumers\\orderplacedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{3FB2298A-6FA2-4AF5-AE27-697704290A0D}|payments-api.csproj|c:\\repos\\workspace\\cloudgames2f\\payments-api\\payments-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3FB2298A-6FA2-4AF5-AE27-697704290A0D}|payments-api.csproj|solutionrelative:payments-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3FB2298A-6FA2-4AF5-AE27-697704290A0D}|payments-api.csproj|c:\\repos\\workspace\\cloudgames2f\\payments-api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{3FB2298A-6FA2-4AF5-AE27-697704290A0D}|payments-api.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
@@ -44,7 +44,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -60,7 +60,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "IPaymentGateway.cs",
               "DocumentMoniker": "C:\\Repos\\Workspace\\CloudGames2F\\payments-api\\Services\\IPaymentGateway.cs",
               "RelativeDocumentMoniker": "Services\\IPaymentGateway.cs",
@@ -73,7 +73,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "FakePaymentGateway.cs",
               "DocumentMoniker": "C:\\Repos\\Workspace\\CloudGames2F\\payments-api\\Services\\FakePaymentGateway.cs",
               "RelativeDocumentMoniker": "Services\\FakePaymentGateway.cs",
@@ -86,7 +86,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "MassTransitConfig.cs",
               "DocumentMoniker": "C:\\Repos\\Workspace\\CloudGames2F\\payments-api\\Messaging\\MassTransitConfig.cs",
               "RelativeDocumentMoniker": "Messaging\\MassTransitConfig.cs",
@@ -99,7 +99,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Repos\\Workspace\\CloudGames2F\\payments-api\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -112,7 +112,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "OrderPlacedConsumer.cs",
               "DocumentMoniker": "C:\\Repos\\Workspace\\CloudGames2F\\payments-api\\Consumers\\OrderPlacedConsumer.cs",
               "RelativeDocumentMoniker": "Consumers\\OrderPlacedConsumer.cs",
@@ -125,7 +125,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "payments-api.csproj",
               "DocumentMoniker": "C:\\Repos\\Workspace\\CloudGames2F\\payments-api\\payments-api.csproj",
               "RelativeDocumentMoniker": "payments-api.csproj",
@@ -146,8 +146,7 @@
               "RelativeToolTip": "Dockerfile",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-02-06T11:28:14.587Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-06T11:28:14.587Z"
             },
             {
               "$type": "Document",
@@ -159,8 +158,7 @@
               "RelativeToolTip": "..\\contracts\\Contratos.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-06T11:30:39.08Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-06T11:30:39.08Z"
             },
             {
               "$type": "Document",
@@ -172,8 +170,7 @@
               "RelativeToolTip": "..\\contracts\\Contracts.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-02-06T11:30:34.966Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-06T11:30:34.966Z"
             }
           ]
         }
